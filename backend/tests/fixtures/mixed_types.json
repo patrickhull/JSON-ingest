@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Full Record",
+    "score": 98.5,
+    "active": true,
+    "notes": "VIP customer",
+    "tags": ["vip", "priority", "reviewed"],
+    "metadata": { "source": "api", "version": 2 }
+  },
+  {
+    "id": 2,
+    "name": "Null Fields Record",
+    "score": null,
+    "active": false,
+    "notes": null,
+    "tags": [],
+    "metadata": { "source": "manual", "version": 1 }
+  },
+  {
+    "id": 3,
+    "name": "Zero and Empty",
+    "score": 0,
+    "active": true,
+    "notes": "",
+    "tags": ["single"],
+    "metadata": { "source": "import", "version": null }
+  }
+]

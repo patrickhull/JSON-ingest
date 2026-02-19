@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "report": "monthly_sales",
+    "generated_at": "2024-01-31T00:00:00Z",
+    "total_records": 5,
+    "page": 1,
+    "per_page": 100
+  },
+  "data": [
+    {
+      "period": "2024-01",
+      "region": "North",
+      "revenue": 125000.00,
+      "units": 450,
+      "vendor": { "id": "V001", "name": "Acme Corp" }
+    },
+    {
+      "period": "2024-01",
+      "region": "South",
+      "revenue": 98000.00,
+      "units": 380,
+      "vendor": { "id": "V002", "name": "Beta Supplies" }
+    },
+    {
+      "period": "2024-01",
+      "region": "East",
+      "revenue": 210000.00,
+      "units": 720,
+      "vendor": { "id": "V003", "name": "Gamma Goods" }
+    },
+    {
+      "period": "2024-01",
+      "region": "West",
+      "revenue": 175000.00,
+      "units": 600,
+      "vendor": { "id": "V001", "name": "Acme Corp" }
+    },
+    {
+      "period": "2024-01",
+      "region": "Central",
+      "revenue": 65000.00,
+      "units": 250,
+      "vendor": { "id": "V004", "name": "Delta Parts" }
+    }
+  ]
+}

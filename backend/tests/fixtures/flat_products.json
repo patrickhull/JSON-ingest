@@ -1,0 +1,7 @@
+[
+  { "sku": "WGT-PRO",  "name": "Widget Pro",          "category": "widgets",     "msrp": 49.99, "stock": 150, "active": true  },
+  { "sku": "WGT-LITE", "name": "Widget Lite",         "category": "widgets",     "msrp": 24.99, "stock": 300, "active": true  },
+  { "sku": "PKG-STD",  "name": "Package Standard",    "category": "packages",    "msrp": 14.99, "stock": 500, "active": true  },
+  { "sku": "PKG-PRO",  "name": "Package Pro",         "category": "packages",    "msrp": 34.99, "stock": 75,  "active": true  },
+  { "sku": "ACC-CBL",  "name": "Accessory Cable",     "category": "accessories", "msrp": 9.99,  "stock": 0,   "active": false }
+]

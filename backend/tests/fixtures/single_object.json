@@ -1,0 +1,14 @@
+{
+  "company": "Omega Supplies",
+  "founded": 1998,
+  "headquarters": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "US"
+  },
+  "contact": {
+    "email": "info@omega.com",
+    "phone": "206-555-0199"
+  },
+  "active": true
+}

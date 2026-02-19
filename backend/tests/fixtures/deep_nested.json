@@ -1,0 +1,54 @@
+[
+  {
+    "id": "LOC-001",
+    "name": "North Warehouse",
+    "address": {
+      "street": "123 Industrial Blvd",
+      "city": "Chicago",
+      "state": "IL",
+      "postal": "60601",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "region": {
+          "name": "North America",
+          "code": "NA"
+        }
+      }
+    },
+    "capacity": {
+      "total_sqft": 50000,
+      "storage": {
+        "shelving": 20000,
+        "bulk": 30000
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "LOC-002",
+    "name": "South Distribution",
+    "address": {
+      "street": "456 Commerce Way",
+      "city": "Houston",
+      "state": "TX",
+      "postal": "77001",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "region": {
+          "name": "North America",
+          "code": "NA"
+        }
+      }
+    },
+    "capacity": {
+      "total_sqft": 80000,
+      "storage": {
+        "shelving": 35000,
+        "bulk": 45000
+      }
+    },
+    "active": true
+  }
+]

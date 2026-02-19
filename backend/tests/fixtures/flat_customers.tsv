@@ -1,0 +1,9 @@
+vendor_id	company_name	contact_name	email	phone	tier	credit_limit	active
+V001	Acme Corp	John Doe	john@acme.com	555-0101	gold	50000	true
+V002	Beta Supplies	Jane Smith	jane@beta.com	555-0102	silver	25000	true
+V003	Gamma Goods	Bob Lee	bob@gamma.net	555-0103	bronze	10000	false
+V004	Delta Parts	Alice Wu	alice@delta.io	555-0104	gold	75000	true
+V005	Epsilon Tech	Charlie Brown	charlie@eps.com	555-0105	silver	30000	true
+V006	Zeta Materials	Diana Prince	diana@zeta.co	555-0106	bronze	15000	true
+V007	Eta Wholesale	Ethan Hunt	ethan@eta.net	555-0107	gold	100000	true
+V008	Theta Traders	Fiona Green	fiona@theta.org	555-0108	silver	20000	false

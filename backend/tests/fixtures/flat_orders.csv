@@ -1,0 +1,11 @@
+order_id,customer_name,email,product_sku,quantity,unit_price,discount_pct,status,order_date
+1001,Alice Smith,alice@example.com,WGT-PRO,5,29.99,10,shipped,2024-01-15
+1002,Bob Jones,bob@jones.net,WGT-LITE,2,14.99,0,pending,2024-01-16
+1003,Carol White,carol@white.co,PKG-STD,10,9.99,5,delivered,2024-01-17
+1004,Dave Brown,dave@brown.io,WGT-PRO,1,29.99,0,cancelled,2024-01-18
+1005,Eve Davis,eve@davis.com,PKG-PRO,3,19.99,15,shipped,2024-01-19
+1006,Frank Miller,frank@miller.org,WGT-LITE,7,14.99,0,pending,2024-01-20
+1007,Grace Lee,grace@lee.com,WGT-PRO,2,29.99,0,delivered,2024-01-21
+1008,Henry Clark,henry@clark.net,PKG-STD,4,9.99,10,shipped,2024-01-22
+1009,Iris Wang,iris@wang.com,WGT-PRO,6,29.99,20,pending,2024-01-23
+1010,Jack Kim,jack@kim.io,PKG-PRO,1,19.99,0,delivered,2024-01-24

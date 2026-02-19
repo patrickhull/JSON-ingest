@@ -1,0 +1,62 @@
+[
+  {
+    "sku": "WGT-PRO",
+    "name": "Widget Pro",
+    "pricing": {
+      "msrp": 49.99,
+      "wholesale": 24.99,
+      "currency": "USD"
+    },
+    "inventory": {
+      "stock": 150,
+      "warehouse": "WH-A",
+      "reorder_threshold": 20
+    },
+    "attributes": {
+      "color": "blue",
+      "material": "aluminum"
+    },
+    "tags": ["featured", "bestseller"],
+    "active": true
+  },
+  {
+    "sku": "WGT-LITE",
+    "name": "Widget Lite",
+    "pricing": {
+      "msrp": 24.99,
+      "wholesale": 12.50,
+      "currency": "USD"
+    },
+    "inventory": {
+      "stock": 300,
+      "warehouse": "WH-B",
+      "reorder_threshold": 50
+    },
+    "attributes": {
+      "color": "white",
+      "material": "plastic"
+    },
+    "tags": ["budget"],
+    "active": true
+  },
+  {
+    "sku": "PKG-PRO",
+    "name": "Package Pro",
+    "pricing": {
+      "msrp": 34.99,
+      "wholesale": 17.00,
+      "currency": "USD"
+    },
+    "inventory": {
+      "stock": 75,
+      "warehouse": "WH-A",
+      "reorder_threshold": 10
+    },
+    "attributes": {
+      "color": "black",
+      "material": "cardboard"
+    },
+    "tags": ["premium", "new"],
+    "active": true
+  }
+]

@@ -22,6 +22,51 @@ export function detectFormat(filename: string): FileFormat {
   }
 }
 
+/**
+ * Recursively flatten a nested object into dot-notation keys so that every
+ * leaf value becomes a direct, mappable field in the pipeline builder.
+ *
+ * - Nested objects  → "parent.child" keys (up to maxDepth levels)
+ * - Arrays          → JSON-stringified string (keeps them as a single column)
+ * - Primitive / null → preserved as-is
+ */
+export function flattenRecord(
+  obj: Record<string, unknown>,
+  prefix = "",
+  depth = 0,
+  maxDepth = 5
+): Record<string, unknown> {
+  const result: Record<string, unknown> = {};
+
+  for (const [key, value] of Object.entries(obj)) {
+    const fullKey = prefix ? `${prefix}.${key}` : key;
+
+    if (
+      depth < maxDepth &&
+      value !== null &&
+      typeof value === "object" &&
+      !Array.isArray(value)
+    ) {
+      Object.assign(
+        result,
+        flattenRecord(
+          value as Record<string, unknown>,
+          fullKey,
+          depth + 1,
+          maxDepth
+        )
+      );
+    } else if (Array.isArray(value)) {
+      // Stringify arrays so they map to a single TEXT column
+      result[fullKey] = JSON.stringify(value);
+    } else {
+      result[fullKey] = value;
+    }
+  }
+
+  return result;
+}
+
 export function parseFile(
   filepath: string,
   format: FileFormat
@@ -59,23 +104,29 @@ function parseJson(filepath: string): Record<string, unknown>[] {
   const content = fs.readFileSync(filepath, "utf-8");
   const parsed = JSON.parse(content) as unknown;
 
-  if (Array.isArray(parsed)) {
-    return parsed as Record<string, unknown>[];
-  }
+  let records: Record<string, unknown>[];
 
-  // If it's an object, wrap it
-  if (typeof parsed === "object" && parsed !== null) {
-    // Check if any value is an array (common pattern: { data: [...] })
+  if (Array.isArray(parsed)) {
+    records = parsed as Record<string, unknown>[];
+  } else if (typeof parsed === "object" && parsed !== null) {
+    // Envelope pattern: unwrap the first array-valued property (e.g. { data: [...] })
     const entries = Object.entries(parsed as Record<string, unknown>);
+    let found = false;
+    records = [];
     for (const [, value] of entries) {
       if (Array.isArray(value)) {
-        return value as Record<string, unknown>[];
+        records = value as Record<string, unknown>[];
+        found = true;
+        break;
       }
     }
-    return [parsed as Record<string, unknown>];
+    if (!found) records = [parsed as Record<string, unknown>];
+  } else {
+    records = [];
   }
 
-  return [];
+  // Flatten nested objects so every leaf field is available for pipeline mapping
+  return records.map((r) => flattenRecord(r));
 }
 
 function parseExcel(filepath: string): Record<string, unknown>[] {
